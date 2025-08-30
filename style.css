@@ -1,0 +1,71 @@
+:root {
+  --bg: #1a1d27;
+  --bg-accent: #13161f;
+  --card: #212633;
+  --edge: rgba(255,255,255,.08);
+  --muted: #aeb4c2;
+  --text: #f0f4fa;
+  --brand-1: #6ed3ff;
+  --brand-2: #a688ff;
+  --brand-3: #5ee6b3;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, system-ui, sans-serif;
+}
+
+.brand {
+  font-family: Orbitron, Inter, sans-serif;
+  letter-spacing: 0.5px;
+}
+
+.hero {
+  position: relative;
+  padding: 80px 0;
+  text-align: center;
+  border-bottom: 1px solid var(--edge);
+  background: linear-gradient(180deg, var(--bg-accent), transparent 60%);
+}
+
+.soft-glow {
+  text-shadow: 0 0 6px rgba(110,211,255,.4), 0 0 18px rgba(166,136,255,.3);
+}
+
+.section {
+  padding: 70px 0;
+}
+
+.card-dark {
+  background: var(--card);
+  border: 1px solid var(--edge);
+  border-radius: 14px;
+}
+
+.card-dark .card-header {
+  background: transparent;
+  border-bottom: 1px solid var(--edge);
+}
+
+.neon-btn {
+  box-shadow: 0 0 10px rgba(110,211,255,.35), inset 0 0 8px rgba(110,211,255,.25);
+  border: 1px solid rgba(110,211,255,.35);
+}
+
+.game {
+  background: linear-gradient(135deg, rgba(110,211,255,.06), rgba(166,136,255,.06));
+  border: 1px solid var(--edge);
+  border-radius: 14px;
+  padding: 18px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.text-light-50 {
+  color: rgba(255,255,255,.65);
+}
+
+.footer {
+  border-top: 1px solid var(--edge);
+}
